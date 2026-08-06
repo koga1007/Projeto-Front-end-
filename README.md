@@ -32,11 +32,6 @@ Referência
 
 <img width="200" height="433" alt="referencia do projeto Front-end" src="https://github.com/user-attachments/assets/7eada672-2db9-4d65-9951-a480e936f743" />
 
-
-Aqui está uma prévia de como ficou o resultado final da interface:
-
-![Preview do Layout](./assets/preview.png)
-
 ---
 
  Como Executar o Projeto
