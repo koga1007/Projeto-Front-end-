@@ -36,4 +36,4 @@ Para visualizar este projeto na sua máquina, siga os passos abaixo:
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/seu-usuario/Projeto-Front-end.git](https://github.com/seu-usuario/nome-do-repositorio.git)# Projeto-Front-end-
+   git clone [https://github.com/seu-usuario/Projeto-Front-end-.git](https://github.com/seu-usuario/nome-do-repositorio.git)# Projeto-Front-end-
