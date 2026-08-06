@@ -1,9 +1,5 @@
 📋 Clone de Site 
 
-<p align="center">
-  <img src="./assets/preview.png" alt="Preview do Projeto" width="100%">
-</p>
-
 Sobre o Projeto
 Este projeto consiste no desenvolvimento da **interface visual (frontend) de uma cópia fiel do site . O objetivo principal foi praticar e aprimorar habilidades de estruturação com HTML5 e estilização avançada com CSS3, focando em boas práticas de design responsivo e fidelidade ao layout original.
 
