@@ -1,8 +1,9 @@
 :root {
     --teal: hsl(171, 66%, 44%);
     --violet: hsl(233, 100%, 69%);
-    --text: hsl(234, 14%, 20%);
-    --footer-bg: lightgrey;
+    --text: hsl(234, 14%, 25%);
+    --muted: hsl(0, 0%, 52%);
+    --footer-bg: hsl(0, 0%, 95%);
     --max-width: 1100px;
 }
 
@@ -42,14 +43,27 @@ h1, h2, h3, p {
 /* Cabeçalho */
 .hero {
     display: flex;
-    justify-content: center;
-    padding-top: 3rem;
-    min-height: 260px;
+    flex-direction: column;
+    align-items: center;
+    padding: 4rem 1.5rem 4rem;
+    text-align: center;
     background: url("bg-header-desktop.png") center top / cover no-repeat;
 }
 
+.hero h1 {
+    font-size: 2rem;
+    font-weight: 500;
+    margin-top: 3rem;
+}
+
+.hero p {
+    max-width: 50ch;
+    margin-top: 1.25rem;
+    color: var(--muted);
+}
+
 .logo img {
-    width: 140px;
+    width: 84px;
 }
 
 /* Seções */
@@ -63,14 +77,15 @@ main > section {
 main > section > h1,
 main > section > h2 {
     font-size: 1.75rem;
+    font-weight: 500;
     margin-bottom: 1.25rem;
 }
 
 main > section > p {
     max-width: 60ch;
     margin: 0 auto;
-    font-size: 1.1rem;
-    color: var(--teal);
+    font-size: 1rem;
+    color: var(--muted);
 }
 
 /* Botões */
@@ -78,7 +93,7 @@ main > section > p {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 1.5rem;
+    gap: 1rem;
     margin-top: 2.5rem;
 }
 
@@ -99,8 +114,8 @@ main > section > p {
     opacity: 0.85;
 }
 
-.btn-ios { background-color: var(--teal); }
-.btn-mac { background-color: var(--violet); }
+.btn-ios { background-color: var(--teal); box-shadow: 0 10px 14px -8px var(--teal); }
+.btn-mac { background-color: var(--violet); box-shadow: 0 10px 14px -8px var(--violet); }
 
 /* Snippets */
 .snippets-content {
@@ -119,13 +134,27 @@ main > section > p {
 }
 
 .snippets-list h3 {
-    font-size: 1.5rem;
+    font-size: 1.1rem;
+    font-weight: 500;
     margin-bottom: 0.75rem;
 }
 
 .snippets-list p,
 .features p {
-    color: var(--teal);
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+/* Imagem do computador encosta na borda esquerda, como na referência */
+.snippets {
+    max-width: none;
+    padding-inline: 0;
+}
+
+.snippets > h2,
+.snippets > p,
+.snippets-list {
+    padding-inline: 1.5rem;
 }
 
 /* Acesso em qualquer lugar */
@@ -149,7 +178,8 @@ main > section > p {
 }
 
 .features h3 {
-    font-size: 1.5rem;
+    font-size: 1.1rem;
+    font-weight: 500;
 }
 
 .features p {
@@ -176,7 +206,7 @@ main > section > p {
     flex-direction: column;
     align-items: center;
     gap: 2rem;
-    padding: 2.5rem 1.5rem;
+    padding: 2.5rem max(1.5rem, calc((100% - var(--max-width)) / 2));
     background-color: var(--footer-bg);
 }
 
@@ -184,7 +214,8 @@ main > section > p {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 2rem 4rem;
+    gap: 2rem 3rem;
+    font-size: 0.9rem;
 }
 
 .footer-nav ul {
@@ -211,7 +242,11 @@ main > section > p {
 
     .snippets-content {
         grid-template-columns: 1.2fr 1fr;
-        gap: 5rem;
+        gap: 4rem;
+    }
+
+    .snippets-list {
+        max-width: 340px;
     }
 
     .features {
@@ -220,6 +255,6 @@ main > section > p {
 
     .footer {
         flex-direction: row;
-        justify-content: space-around;
+        justify-content: space-between;
     }
 }
