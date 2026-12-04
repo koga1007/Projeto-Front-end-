@@ -2,7 +2,7 @@
 
 Clone de uma landing page, feito para praticar HTML semântico e CSS responsivo, com foco em fidelidade ao layout original.
 
-🔗 **Demonstração:** _(coloque aqui o link do GitHub Pages)_
+
 
 ### Layout de referência
 
