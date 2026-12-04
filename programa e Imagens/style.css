@@ -1,0 +1,225 @@
+:root {
+    --teal: hsl(171, 66%, 44%);
+    --violet: hsl(233, 100%, 69%);
+    --text: hsl(234, 14%, 20%);
+    --footer-bg: lightgrey;
+    --max-width: 1100px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    color: var(--text);
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+/* Cabeçalho */
+.hero {
+    display: flex;
+    justify-content: center;
+    padding-top: 3rem;
+    min-height: 260px;
+    background: url("bg-header-desktop.png") center top / cover no-repeat;
+}
+
+.logo img {
+    width: 140px;
+}
+
+/* Seções */
+main > section {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+    text-align: center;
+}
+
+main > section > h1,
+main > section > h2 {
+    font-size: 1.75rem;
+    margin-bottom: 1.25rem;
+}
+
+main > section > p {
+    max-width: 60ch;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    color: var(--teal);
+}
+
+/* Botões */
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 50px;
+    border-radius: 25px;
+    color: white;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.btn:hover,
+.btn:focus-visible {
+    opacity: 0.85;
+}
+
+.btn-ios { background-color: var(--teal); }
+.btn-mac { background-color: var(--violet); }
+
+/* Snippets */
+.snippets-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    align-items: center;
+    margin-top: 3rem;
+    text-align: left;
+}
+
+.snippets-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.snippets-list h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.snippets-list p,
+.features p {
+    color: var(--teal);
+}
+
+/* Acesso em qualquer lugar */
+.access img {
+    margin-top: 3rem;
+}
+
+/* Features */
+.features {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.features li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.features h3 {
+    font-size: 1.5rem;
+}
+
+.features p {
+    max-width: 30ch;
+}
+
+/* Parceiros */
+.partners {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 2rem;
+}
+
+.partners img {
+    max-height: 40px;
+    width: auto;
+}
+
+/* Rodapé */
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 2.5rem 1.5rem;
+    background-color: var(--footer-bg);
+}
+
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem 4rem;
+}
+
+.footer-nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.footer-nav a:hover,
+.footer-nav a:focus-visible {
+    text-decoration: underline;
+}
+
+.social {
+    display: flex;
+    gap: 1.25rem;
+}
+
+/* Telas maiores */
+@media (min-width: 768px) {
+    .hero {
+        padding-top: 4rem;
+    }
+
+    .snippets-content {
+        grid-template-columns: 1.2fr 1fr;
+        gap: 5rem;
+    }
+
+    .features {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer {
+        flex-direction: row;
+        justify-content: space-around;
+    }
+}
