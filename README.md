@@ -4,6 +4,10 @@ Clone de uma landing page, feito para praticar HTML semântico e CSS responsivo,
 
 🔗 **Demonstração:** _(coloque aqui o link do GitHub Pages)_
 
+### Layout de referência
+
+![Layout de referência da landing page](programa%20e%20Imagens/Referencia.jpg)
+
 ## Tecnologias
 
 - **HTML5**: estrutura semântica (`header`, `main`, `section`, `footer`, `nav`)
